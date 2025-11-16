@@ -1,0 +1,271 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* VARS */
+:root {
+    --font-utama: 'Poppins', sans-serif;
+    --font-sec: 'Outfit', sans-serif;
+    --nav-height: 72px;
+    --page-padding: 3rem;
+}
+
+/* smooth scroll + offset supaya element tidak tertutup navbar fixed */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--nav-height) + 2rem);
+}
+
+/* atau: offset per-section (lebih aman kalau tidak mau global) */
+section,
+header,
+.data {
+    scroll-margin-top: calc(var(--nav-height) + 0.5rem);
+}
+
+
+header {
+    min-height: 100vh;
+    font-family: var(--font-utama);
+    background: linear-gradient(rgba(0, 0, 0, 0.4),
+            rgba(0, 0, 0, 0.4)),
+        url('./asset/lotus-design-n-print-ik9WP2V8Vas-unsplash.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding-top: calc(var(--nav-height) + 1rem);
+}
+
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem;
+    background-color: rgba(255, 255, 255, 0.95);
+    font-size: 1rem;
+    font-weight: 500;
+    z-index: 200;
+}
+
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+
+.navlink {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    list-style: none;
+    margin: 0;
+}
+
+.navlink a {
+    color: #111;
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+.navlink a:hover {
+    color: #ff9500;
+}
+
+
+.data {
+    max-width: 500px;
+    width: calc(100% - 10%);
+    color: #fff;
+    padding: 1.75rem 1.5rem;
+    background-color: rgba(82, 88, 102, 0.75);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    margin-left: 5%;
+    margin-right: auto;
+    z-index: 40;
+}
+
+
+.btn {
+    padding: 0.9rem 1.8rem;
+    background-color: #000000;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 1rem;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.btn:hover {
+    background-color: #ff9500;
+    color: #111;
+}
+
+
+.kiri {
+    padding-top: 2rem;
+}
+
+.kiri img {
+    max-width: 600px;
+}
+
+
+.kanan {
+    padding-top: 2rem;
+}
+
+.kanan-cta {
+    text-align: left;
+    font-family: var(--font-sec);
+    margin: auto;
+    margin-top: 2rem;
+}
+
+.feather-card {
+    height: 400px;
+    padding-top: 2rem;
+}
+
+.kotak-1 img {
+    width: auto;
+    height: 70px;
+}
+
+.kotak-1 {
+    gap: 2rem;
+}
+
+.kotak-2 img {
+    width: auto;
+    height: 70px;
+}
+
+.kotak-2 {
+    gap: 2rem;
+}
+
+.kotak-3 img {
+    width: auto;
+    height: 70px;
+}
+
+.kotak-3 {
+    gap: 2rem;
+}
+
+
+
+/* service */
+
+.service {
+    font-family: var(--font-utama);
+}
+
+.service-kiri,
+.service-kanan {
+    height: 500px;
+}
+
+.kotak-acara {
+    padding-top: 7rem;
+    text-align: left;
+}
+
+
+.phone-call {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    display: flex;
+    text-align: center;
+    font-weight: 800;
+}
+
+.learn-btn {
+    /* padding: 0.4rem; */
+    height: 50px;
+    width: 100px;
+    border-radius: 5px;
+    background-color: #ff9500;
+    color: black;
+    border: none;
+}
+
+.learn-btn:hover {
+    background-color: #000000;
+    color: #ff9500;
+    border: none;
+    transition: ease 300ms;
+}
+
+.service-kanan img {
+    width: 330px;
+    background-size: cover;
+    height: auto;
+}
+
+.form-utama {
+    border: 1px solid black;
+    background-size: cover;
+    background-position: center;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 5px;
+    align-items: left;
+    justify-content: start;
+    margin-left: 30rem;
+    max-width: 600px;
+    padding: 5rem;
+}
+
+footer {
+    font-family: var(--font-utama);
+}
+
+.footer-container {
+    background-color: #000000;
+    height: 300px;
+}
+
+.footer-1,
+.footer-2,
+.footer-3,
+.footer-4 {
+    color: white;
+    padding: 2rem;
+}
+
+.navlink-footer {
+    list-style-type: none;
+}
+
+.navlink-footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.navlink-footer a:hover {
+    color: #ff9500;
+    transition: ease 300ms;
+}
+
+.hr-white {
+    border: 1px solid #fff !important;
+    opacity: 1 !important;
+}
